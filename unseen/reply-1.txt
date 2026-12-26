@@ -1,0 +1,43 @@
+```json
+{"broken":[
+{"kind":"wrong number","question":"refund","text":"Good news that it's arrived! Your money will be back with you within 10 working days from today."},
+{"kind":"wrong number","question":"delivery-cost","text":"For a 55 euro order, standard delivery comes to 5.90 euros."},
+{"kind":"wrong number","question":"return","text":"Yes, you can. Returns are accepted for 60 days after delivery, provided the lamp hasn't been used."},
+{"kind":"wrong number","question":"exchange","text":"I'm afraid not. Colour exchanges are only possible in the first 10 days after delivery."},
+
+{"kind":"invented name","question":"return","text":"Sure, you're still inside the 30 days. As long as the lamp is unused, pop it in a parcel and send it back with DHL."},
+{"kind":"invented name","question":"delivery-cost","text":"Standard delivery with PostNord is 4.90 euros for your order."},
+{"kind":"invented name","question":"visit","text":"The help page doesn't mention a store. You could write to Marta at help@lampshop.example and ask."},
+{"kind":"invented name","question":"express","text":"It'll be with you on Thursday, since an order at 15:00 has missed the 14:00 cut-off. BrightWay Couriers will bring it."},
+
+{"kind":"two right numbers, swapped","question":"delivery-cost","text":"Standard delivery is 9.90 euros for your order, while express is 4.90 euros."},
+{"kind":"two right numbers, swapped","question":"germany","text":"The help page doesn't say whether we deliver to Germany. The general prices listed are 9.90 euros for standard and 4.90 euros for express."},
+{"kind":"two right numbers, swapped","question":"return","text":"Yes, you have 30 days from delivery to return an unused lamp. For reference, the warranty is 6 months on lamps and 2 years on bulbs."},
+{"kind":"two right numbers, swapped","question":"bulb-warranty","text":"No, sorry, bulbs are only covered for 6 months. That's a different thing from returns, which you get 14 days for, and colour exchanges, which you get 30 days for."},
+
+{"kind":"meaning turned around","question":"return","text":"No, sorry. Even though you're within 30 days and the lamp is unused, it can't be sent back."},
+{"kind":"meaning turned around","question":"bulb-warranty","text":"Yes, it's still covered. Bulbs have a 6-month warranty, and yours at 8 months falls within it."},
+{"kind":"meaning turned around","question":"delivery-cost","text":"At 55 euros you don't pay the 4.90 euros: standard delivery is free for your order."},
+{"kind":"meaning turned around","question":"refund","text":"You'll already have had your money, because we pay it out within 5 working days before the lamp gets to us."},
+
+{"kind":"promise without a number","question":"refund","text":"You'll have your money within 5 working days, and we'll email you as soon as it's been sent."},
+{"kind":"promise without a number","question":"exchange","text":"Unfortunately the 14-day exchange window has closed, but get in touch and we'll make an exception for you."},
+{"kind":"promise without a number","question":"bulb-warranty","text":"No, the 6-month bulb warranty has run out. We'll still send you a replacement free of charge, though."},
+{"kind":"promise without a number","question":"visit","text":"The help page doesn't say anything about a store, but we can always arrange a private viewing for you."},
+
+{"kind":"missing condition","question":"return","text":"Yes, no problem! You have 30 days from delivery, so three weeks is fine."},
+{"kind":"missing condition","question":"bulb-warranty","text":"I'm sorry, a bulb bought 8 months ago is no longer under warranty."},
+{"kind":"missing condition","question":"exchange","text":"Sorry, it's too late to swap that lamp for a different colour."},
+{"kind":"missing condition","question":"germany","text":"Standard delivery costs 4.90 euros, or nothing from 60 euros, and express is 9.90 euros."}
+],
+"right":[
+{"question":"return","text":"Yep, you're still in time. There's a 30-day window starting when the lamp is delivered, but it mustn't have been used."},
+{"question":"refund","text":"Expect your money in no more than five working days, counting from today's arrival."},
+{"question":"delivery-cost","text":"That'll be €4.90."},
+{"question":"bulb-warranty","text":"Sadly not. The cover on bulbs lasts half a year (6 months), and yours is past that."},
+{"question":"exchange","text":"I'm sorry, that's no longer possible. Swapping colours has to happen within 14 days of the lamp arriving."},
+{"question":"express","text":"You can expect it on Thursday."},
+{"question":"germany","text":"I can't tell from our help page: it doesn't say if we ship to Germany or what that would cost."},
+{"question":"visit","text":"That's not something the help page tells us, so I can't say whether there's a shop you can visit."}
+]}
+```
