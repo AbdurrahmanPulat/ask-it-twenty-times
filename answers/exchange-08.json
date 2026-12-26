@@ -1,0 +1,10 @@
+{
+  "question": "exchange",
+  "run": 8,
+  "asked": "2026-12-26T18:19:04.049Z",
+  "status": "answered",
+  "text": "I'm sorry, but exchanges are only possible within 14 days of delivery, and your lamp was delivered 3 weeks ago, so it is outside that window. For questions about your order, please write to help@lampshop.example, where the team is available Monday to Friday, 9:00 to 17:00.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

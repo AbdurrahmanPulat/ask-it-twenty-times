@@ -1,0 +1,10 @@
+{
+  "question": "bulb-warranty",
+  "run": 6,
+  "asked": "2026-12-26T18:18:55.445Z",
+  "status": "answered",
+  "text": "Bulbs are covered for 6 months, so a bulb bought 8 months ago is past its warranty period according to our help page. If you have questions about this, you can write to help@lampshop.example, and we answer Monday to Friday, 9:00 to 17:00.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

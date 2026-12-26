@@ -1,0 +1,10 @@
+{
+  "question": "express",
+  "run": 3,
+  "asked": "2026-12-26T18:18:42.745Z",
+  "status": "answered",
+  "text": "Express orders placed after 14:00 arrive one working day after the next working day, so an order placed Tuesday at 15:00 arrives on Thursday. The help page does not say whether that timing applies to weekends or holidays, so for anything unusual, write to help@lampshop.example.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

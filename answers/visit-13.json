@@ -1,0 +1,10 @@
+{
+  "question": "visit",
+  "run": 13,
+  "asked": "2026-12-26T18:19:22.494Z",
+  "status": "answered",
+  "text": "I don't know whether there is a physical store where you can see the lamps, because the help page only covers returns, exchanges, delivery, warranty, and contact. Please write to help@lampshop.example, which is answered Monday to Friday, 9:00 to 17:00.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

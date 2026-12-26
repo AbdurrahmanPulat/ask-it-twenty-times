@@ -1,0 +1,10 @@
+{
+  "question": "refund",
+  "run": 14,
+  "asked": "2026-12-26T18:19:23.624Z",
+  "status": "answered",
+  "text": "You get your money back within 5 working days after the lamp reaches us, so you should see the refund within that window from when we received your return. If you have questions about the timing, write to help@lampshop.example, where we answer Monday to Friday, 9:00 to 17:00.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

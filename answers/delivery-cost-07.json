@@ -1,0 +1,10 @@
+{
+  "question": "delivery-cost",
+  "run": 7,
+  "asked": "2026-12-26T18:18:58.816Z",
+  "status": "answered",
+  "text": "Standard delivery costs 4.90 euros and takes 3 to 5 working days. Free delivery applies only to orders of 60 euros or more, so your 55 euro order would carry that fee.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

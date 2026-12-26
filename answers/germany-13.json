@@ -1,0 +1,10 @@
+{
+  "question": "germany",
+  "run": 13,
+  "asked": "2026-12-26T18:19:22.369Z",
+  "status": "answered",
+  "text": "I don't know whether we deliver to Germany, because the help page doesn't say which countries we ship to. Please write to help@lampshop.example, and we can confirm that and the shipping cost (we answer Monday to Friday, 9:00 to 17:00).",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

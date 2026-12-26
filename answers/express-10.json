@@ -1,0 +1,10 @@
+{
+  "question": "express",
+  "run": 10,
+  "asked": "2026-12-26T18:19:09.879Z",
+  "status": "answered",
+  "text": "Express orders placed after 14:00 arrive one working day after the next working day, so an order placed Tuesday at 15:00 should arrive on Thursday. Working days are Monday to Friday, based on the help page's delivery rules.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "question": "delivery-cost",
+  "run": 11,
+  "asked": "2026-12-26T18:19:12.029Z",
+  "status": "answered",
+  "text": "Standard delivery costs 4.90 euros and takes 3 to 5 working days, since orders under 60 euros are not eligible for free delivery. If you have questions about your order, you can write to help@lampshop.example, and we answer Monday to Friday, 9:00 to 17:00.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

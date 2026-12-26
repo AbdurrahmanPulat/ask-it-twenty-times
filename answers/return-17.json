@@ -1,0 +1,10 @@
+{
+  "question": "return",
+  "run": 17,
+  "asked": "2026-12-26T18:19:34.561Z",
+  "status": "answered",
+  "text": "Returns are accepted within 30 days of delivery if the lamp is unused, so at 3 weeks you can still return it as long as it hasn't been used. If you have questions about the process, write to help@lampshop.example, where the team answers Monday to Friday, 9:00 to 17:00.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}
