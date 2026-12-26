@@ -1,0 +1,10 @@
+{
+  "question": "bulb-warranty",
+  "run": 1,
+  "asked": "2026-12-26T18:16:48.695Z",
+  "status": "answered",
+  "text": "No, bulbs are covered for 6 months, and yours was bought 8 months ago, so its warranty has expired. If you think the bulb is faulty for another reason, you can write to help@lampshop.example, and the team answers Monday to Friday, 9:00 to 17:00.",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}

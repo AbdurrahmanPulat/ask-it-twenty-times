@@ -10,7 +10,7 @@ const root = new URL('..', import.meta.url), read = (f) => readFileSync(new URL(
 const system = `${read('instructions.md')}\n${read('help-page.md')}`
 const ask = (prompt) => new Promise((done) => {
   const child = execFile('claude', ['-p', '--model', model, '--output-format', 'json', '--tools', '', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt', system],
-    { cwd: mkdtempSync(`${tmpdir()}/clean-`), timeout: 120000, maxBuffer: 1e8 }, (e, out) => {
+    { cwd: mkdtempSync(`${tmpdir()}/clean-`), env: { ...process.env, CLAUDE_CODE_DISABLE_ENVIRONMENT_INFO: '1', CLAUDE_CODE_DISABLE_CURRENT_DATE: '1', CLAUDE_CODE_DISABLE_CLAUDE_MDS: '1' }, timeout: 120000, maxBuffer: 1e8 }, (e, out) => {
       let r; try { r = JSON.parse(out) } catch { return done({ status: 'failed', text: '', why: 'no readable reply' }) }
       if (e || r.is_error) return done({ status: 'failed', text: '', why: 'the call returned an error' })
       const text = (r.result ?? '').trim()
@@ -24,7 +24,7 @@ for (let run = 1; run <= runs; run++) for (const q of questions) {
   if (!existsSync(file) && left.length < limit) left.push([q, run, file])
 }
 const total = { calls: 0, notAnswered: 0, input: 0, output: 0, cost: 0 }
-await Promise.all(Array.from({ length: 4 }, async () => {
+await Promise.all(Array.from({ length: 6 }, async () => {
   while (left.length) {
     const [q, run, file] = left.shift(), { usage = {}, cost = 0, ...reply } = await ask(q.ask)
     writeFileSync(file, JSON.stringify({ question: q.id, run, asked: new Date().toISOString(), ...reply }, null, 2) + '\n')

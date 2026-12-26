@@ -1,0 +1,10 @@
+{
+  "question": "exchange",
+  "run": 1,
+  "asked": "2026-12-26T18:16:51.596Z",
+  "status": "answered",
+  "text": "Unfortunately, exchanges are only possible within 14 days of delivery, so an exchange isn't available for a lamp delivered 3 weeks ago. Because your lamp was delivered 3 weeks ago, you may still be able to return it within 30 days of delivery if it is unused, and you would receive your money back within 5 working days after we receive it. For other questions, write to help@lampshop.example (Monday to Friday, 9:00 to 17:00).",
+  "models": [
+    "claude-haiku-5-5"
+  ]
+}
