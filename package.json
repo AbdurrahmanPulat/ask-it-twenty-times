@@ -1,0 +1,11 @@
+{
+  "name": "ask-it-twenty-times",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "show": "node scripts/report.js --show",
+    "table": "node scripts/report.js"
+  }
+}
