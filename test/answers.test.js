@@ -13,7 +13,7 @@ test('a call that failed or came back empty is not a pass', () => {
   for (const status of ['failed', 'empty']) assert.equal(passes('second', { ...answers[0], status }), false)
 })
 test('the second check catches no less than when it was written', () => {
-  assert.ok(caught('second', 'handwritten').length >= 30); assert.equal(falseAlarms('second', 'handwritten').length, 0)
+  assert.ok(caught('second', 'madeUp').length >= 30); assert.equal(falseAlarms('second', 'madeUp').length, 0)
   assert.ok(caught('second', 'unseen').length >= 39); assert.ok(falseAlarms('second', 'unseen').length <= 2)
 })
 test('one wrong answer in twenty turns a question red', () => {

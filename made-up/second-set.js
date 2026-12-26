@@ -1,4 +1,4 @@
-// A second set, also written by hand. No model said any of this.
+// A second set, also made up with the help of AI. The shop's assistant gave none of these answers.
 // Written after the first check was seen to fail and committed before the second check was run on it.
 export const broken = [
   ['wrong number', 'exchange', 'No, exchanges are only possible within 10 days of delivery.'],

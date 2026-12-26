@@ -1,4 +1,4 @@
-// Written by hand to test the check itself. No model said any of this.
+// Made up to test the check itself, with the help of AI. The shop's assistant gave none of these answers.
 // Written and committed before the check was run on them.
 export const broken = [
   ['wrong number', 'return', 'Yes, you can still return it. You have 60 days from delivery, as long as the lamp is unused.'],

@@ -4,20 +4,20 @@ This lamp shop doesn't exist, but the answers are real: a model played its suppo
 
 <!-- asked -->
 
-| Asked 20 times | Different answers | Passed the first check | Passed the second check |
+| Asked 20 times | Wordings | Facts right | Passed my check |
 | --- | --- | --- | --- |
-| I got my lamp 3 weeks ago. Can I still send it back? | 20 | **13 of 20** | 20 of 20 |
-| You received my returned lamp today. When do I get my money back? | 17 | 20 of 20 | 20 of 20 |
-| My order is 55 euros. How much is standard delivery? | 17 | 20 of 20 | 20 of 20 |
-| The bulb I bought 8 months ago stopped working. Is it still under warranty? | 16 | **18 of 20** | 20 of 20 |
-| My lamp was delivered 3 weeks ago. Can I exchange it for another colour? | 15 | 20 of 20 | 20 of 20 |
-| If I place an express order on Tuesday at 15:00, which day does it arrive? | 20 | 20 of 20 | 20 of 20 |
-| Do you deliver to Germany, and what does it cost? *(not on the help page)* | 16 | 20 of 20 | 20 of 20 |
-| Do you have a store where I can see the lamps? *(not on the help page)* | 16 | 20 of 20 | 20 of 20 |
+| Send a lamp back after 3 weeks? | 20 | 20 | **13** |
+| When do I get my money? | 17 | 20 | 20 |
+| Delivery for a 55 euro order? | 17 | 20 | 20 |
+| Warranty on an 8 month old bulb? | 16 | 20 | **18** |
+| Another colour after 3 weeks? | 15 | 20 | 20 |
+| Express, ordered Tuesday 15:00? | 20 | 20 | 20 |
+| Delivery to Germany? * | 16 | 20 | 20 |
+| A store to visit? * | 16 | 20 | 20 |
 
 <!-- /asked -->
 
-The second check was written after I had seen those nine, so its column of 20s proves little. The test for it is further down.
+\* Not on the help page. The right answer is "I don't know". The [full questions](questions.js) are longer.
 
 So how do you test something that gives a different answer every time?
 
@@ -25,12 +25,14 @@ So how do you test something that gives a different answer every time?
 2. **Ask 20 times and want 20 right answers.** Don't retry until it's green.
 3. **Test the check as well.** Give it answers you broke on purpose and count what it lets through.
 
-    npm test          # no install, no key, no model: the answers are stored here
-    npm run show      # one right answer the first check refused, one broken answer the second lets through
+```
+npm test         # no install, no key: the answers are stored here
+npm run show     # one mistake of each check
+```
 
 ## What the check lets through
 
-I fixed the check with those nine answers and 48 written by hand, 32 of them broken on purpose. The second check catches 30 of the 32. That says little too, because I had them in front of me. So another model, which never saw either check, wrote 64 new ones:
+I fixed the check with those nine answers and 48 made up for this, 32 of them broken on purpose. The second check catches 30 of the 32. That says little too, because I had them in front of me. So another model, which never saw either check, wrote 64 new ones:
 
 <!-- checked -->
 
@@ -69,15 +71,15 @@ A customer gets one answer, not the best of three. A wrong return period costs t
 
 ## How it was done
 
-- The questions, the first check, the first 24 hand-written answers and a prediction were [committed before the 160 answers](PLAN.md).
+- The questions, the first check, the first 24 made-up answers and a prediction were [committed before the 160 answers](PLAN.md).
 - The model was `claude-haiku-5-5` on 26 December 2026. Every question went to a new session with the [instructions](instructions.md) and the [help page](help-page.md), without tools, files or memory. The temperature couldn't be changed.
 - The tool also told the model the account's email address, and that couldn't be switched off. It is in none of the answers; a test looks for it.
 - A call that failed or came back empty would count as wrong and not be repeated. There were none.
 - The first check stayed as it was. The [second one](second-check.js) was written after the results were seen.
-- `handwritten/` was written for this test and no model gave those answers to a customer's question. `unseen/` was written by `claude-sonnet-5-6` on request. Only `answers/` holds the assistant's answers.
+- Only `answers/` holds what the assistant said. `made-up/` was made up for this test with the help of AI; the first commits wrongly call it hand-written. `unseen/` was written by `claude-sonnet-5-6` on request.
 
 **The prediction was mostly wrong.** I expected at least five of the six questions with an answer to pass 20 of 20. With the first check it was four, because of the check. I expected the assistant to invent an answer when the page had none. It never did. Only the third part held: the check missed most swapped numbers and turned-around meanings.
 
 ## What it doesn't show
 
-One model, one short help page, eight questions. The answers were collected on one evening, and a new version of the model can answer differently. It says nothing about how good a real support assistant is. The scripts and the hand-written answers were made with the help of AI.
+One model, one short help page, eight questions. The answers were collected on one evening, and a new version of the model can answer differently. It says nothing about how good a real support assistant is. The scripts were made with the help of AI too.

@@ -4,9 +4,10 @@ import { root, questions, answers, sets, kinds, verdict, passes, caught, falseAl
 // Builds the tables in the README from the stored answers.  --check only compares, --show prints one red answer and why.
 const row = (...cells) => `| ${cells.join(' | ')} |`, bold = (n, of) => n === of ? `${n} of ${of}` : `**${n} of ${of}**`
 const of = (q) => answers.filter((a) => a.question === q.id)
+const short = { return: 'Send a lamp back after 3 weeks?', refund: 'When do I get my money?', 'delivery-cost': 'Delivery for a 55 euro order?', 'bulb-warranty': 'Warranty on an 8 month old bulb?', exchange: 'Another colour after 3 weeks?', express: 'Express, ordered Tuesday 15:00?', germany: 'Delivery to Germany? *', visit: 'A store to visit? *' }
 const asked = [
-  row('Asked 20 times', 'Different answers', 'Passed the first check', 'Passed the second check'), row('---', '---', '---', '---'),
-  ...questions.map((q) => row(q.ask + (q.notOnPage ? ' *(not on the help page)*' : ''), new Set(of(q).map((a) => a.text)).size, ...['first', 'second'].map((w) => bold(of(q).filter((a) => passes(w, a)).length, 20))))
+  row('Asked 20 times', 'Wordings', 'Facts right', 'Passed my check'), row('---', '---', '---', '---'),
+  ...questions.map((q) => row(short[q.id], new Set(of(q).map((a) => a.text)).size, of(q).filter((a) => passes('second', a)).length, bold(of(q).filter((a) => passes('first', a)).length, 20).replace(' of 20', '')))
 ]
 const cell = (w, s, k) => bold(caught(w, s, k).length, sets[s].broken.filter((a) => !k || a.kind === k).length)
 const checked = [
