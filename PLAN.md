@@ -12,7 +12,7 @@
 
 **A call that fails or comes back empty** is written down and counts as an answer that isn't right. It isn't asked again.
 
-**The check is tested too,** with [24 answers written by hand](handwritten/answers.js): 16 broken and 8 right ones in unusual words. If the check changes after the results are seen, the numbers of the first version stay in the README.
+**The check is tested too,** with [24 answers written by hand](handwritten/first-set.js): 16 broken and 8 right ones in unusual words. If the check changes after the results are seen, the numbers of the first version stay in the README.
 
 **Prediction.**
 - At least five of the six questions with an answer get 20 of 20.
